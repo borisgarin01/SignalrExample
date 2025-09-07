@@ -1,0 +1,6 @@
+﻿.vs
+bin
+obj
+wwwroot/js/signalr/dist
+*.user
+*.sln
